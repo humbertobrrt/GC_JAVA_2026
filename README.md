@@ -29,9 +29,11 @@ Este repositório reúne os códigos, exercícios e projetos desenvolvidos ao lo
 
 ## 🏆 Conquistas
 
-<p align="center">
-  <img src="./assets/badges.png" width="700" alt="Badges de conquistas"/>
-</p>
+
+
+ <img src="./assets/conquistas.png" width="700"/>
+
+
 
 ---
 
